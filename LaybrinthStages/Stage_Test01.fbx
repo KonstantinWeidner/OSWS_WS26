@@ -1,0 +1,1885 @@
+; FBX 7.7.0 project file
+; ----------------------------------------------------
+
+FBXHeaderExtension:  {
+	FBXHeaderVersion: 1004
+	FBXVersion: 7700
+	CreationTimeStamp:  {
+		Version: 1000
+		Year: 2026
+		Month: 12
+		Day: 4
+		Hour: 17
+		Minute: 34
+		Second: 58
+		Millisecond: 670
+	}
+	Creator: "FBX SDK/FBX Plugins version 2020.3.11"
+	OtherFlags:  {
+		TCDefinition: 127
+	}
+	SceneInfo: "SceneInfo::GlobalInfo", "UserData" {
+		Type: "UserData"
+		Version: 100
+		MetaData:  {
+			Version: 100
+			Title: "Created by FBX Exporter from Unity Technologies"
+			Subject: ""
+			Author: "Unity Technologies"
+			Keywords: "Nodes Meshes Materials Textures Cameras Lights Skins Animation"
+			Revision: "1.0"
+			Comment: ""
+		}
+		Properties70:  {
+			P: "Original", "Compound", "", ""
+			P: "Original|ApplicationVendor", "KString", "", "", ""
+			P: "Original|ApplicationName", "KString", "", "", "Unity FBX Exporter"
+			P: "Original|ApplicationVersion", "KString", "", "", "5.1.7"
+			P: "Original|DateTime_GMT", "DateTime", "", "", ""
+			P: "Original|FileName", "KString", "", "", ""
+			P: "LastSaved", "Compound", "", ""
+			P: "LastSaved|ApplicationVendor", "KString", "", "", ""
+			P: "LastSaved|ApplicationName", "KString", "", "", "Unity FBX Exporter"
+			P: "LastSaved|ApplicationVersion", "KString", "", "", "5.1.7"
+			P: "LastSaved|DateTime_GMT", "DateTime", "", "", ""
+		}
+	}
+}
+GlobalSettings:  {
+	Version: 1000
+	Properties70:  {
+		P: "UpAxis", "int", "Integer", "",1
+		P: "UpAxisSign", "int", "Integer", "",1
+		P: "FrontAxis", "int", "Integer", "",2
+		P: "FrontAxisSign", "int", "Integer", "",1
+		P: "CoordAxis", "int", "Integer", "",0
+		P: "CoordAxisSign", "int", "Integer", "",1
+		P: "OriginalUpAxis", "int", "Integer", "",-1
+		P: "OriginalUpAxisSign", "int", "Integer", "",1
+		P: "UnitScaleFactor", "double", "Number", "",1
+		P: "OriginalUnitScaleFactor", "double", "Number", "",1
+		P: "AmbientColor", "ColorRGB", "Color", "",0,0,0
+		P: "DefaultCamera", "KString", "", "", "Producer Perspective"
+		P: "TimeMode", "enum", "", "",0
+		P: "TimeProtocol", "enum", "", "",2
+		P: "SnapOnFrameMode", "enum", "", "",0
+		P: "TimeSpanStart", "KTime", "Time", "",0
+		P: "TimeSpanStop", "KTime", "Time", "",46186158000
+		P: "CustomFrameRate", "double", "Number", "",-1
+		P: "TimeMarker", "Compound", "", ""
+		P: "CurrentTimeMarker", "int", "Integer", "",-1
+	}
+}
+
+; Documents Description
+;------------------------------------------------------------------
+
+Documents:  {
+	Count: 1
+	Document: 2538132090224, "Scene", "Scene" {
+		Properties70:  {
+			P: "SourceObject", "object", "", ""
+			P: "ActiveAnimStackName", "KString", "", "", ""
+		}
+		RootNode: 0
+	}
+}
+
+; Document References
+;------------------------------------------------------------------
+
+References:  {
+}
+
+; Object definitions
+;------------------------------------------------------------------
+
+Definitions:  {
+	Version: 100
+	Count: 70
+	ObjectType: "GlobalSettings" {
+		Count: 1
+	}
+	ObjectType: "Model" {
+		Count: 60
+		PropertyTemplate: "FbxNode" {
+			Properties70:  {
+				P: "QuaternionInterpolate", "enum", "", "",0
+				P: "RotationOffset", "Vector3D", "Vector", "",0,0,0
+				P: "RotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingOffset", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationActive", "bool", "", "",0
+				P: "TranslationMin", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMax", "Vector3D", "Vector", "",0,0,0
+				P: "TranslationMinX", "bool", "", "",0
+				P: "TranslationMinY", "bool", "", "",0
+				P: "TranslationMinZ", "bool", "", "",0
+				P: "TranslationMaxX", "bool", "", "",0
+				P: "TranslationMaxY", "bool", "", "",0
+				P: "TranslationMaxZ", "bool", "", "",0
+				P: "RotationOrder", "enum", "", "",0
+				P: "RotationSpaceForLimitOnly", "bool", "", "",0
+				P: "RotationStiffnessX", "double", "Number", "",0
+				P: "RotationStiffnessY", "double", "Number", "",0
+				P: "RotationStiffnessZ", "double", "Number", "",0
+				P: "AxisLen", "double", "Number", "",10
+				P: "PreRotation", "Vector3D", "Vector", "",0,0,0
+				P: "PostRotation", "Vector3D", "Vector", "",0,0,0
+				P: "RotationActive", "bool", "", "",0
+				P: "RotationMin", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMax", "Vector3D", "Vector", "",0,0,0
+				P: "RotationMinX", "bool", "", "",0
+				P: "RotationMinY", "bool", "", "",0
+				P: "RotationMinZ", "bool", "", "",0
+				P: "RotationMaxX", "bool", "", "",0
+				P: "RotationMaxY", "bool", "", "",0
+				P: "RotationMaxZ", "bool", "", "",0
+				P: "InheritType", "enum", "", "",0
+				P: "ScalingActive", "bool", "", "",0
+				P: "ScalingMin", "Vector3D", "Vector", "",0,0,0
+				P: "ScalingMax", "Vector3D", "Vector", "",1,1,1
+				P: "ScalingMinX", "bool", "", "",0
+				P: "ScalingMinY", "bool", "", "",0
+				P: "ScalingMinZ", "bool", "", "",0
+				P: "ScalingMaxX", "bool", "", "",0
+				P: "ScalingMaxY", "bool", "", "",0
+				P: "ScalingMaxZ", "bool", "", "",0
+				P: "GeometricTranslation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricRotation", "Vector3D", "Vector", "",0,0,0
+				P: "GeometricScaling", "Vector3D", "Vector", "",1,1,1
+				P: "MinDampRangeX", "double", "Number", "",0
+				P: "MinDampRangeY", "double", "Number", "",0
+				P: "MinDampRangeZ", "double", "Number", "",0
+				P: "MaxDampRangeX", "double", "Number", "",0
+				P: "MaxDampRangeY", "double", "Number", "",0
+				P: "MaxDampRangeZ", "double", "Number", "",0
+				P: "MinDampStrengthX", "double", "Number", "",0
+				P: "MinDampStrengthY", "double", "Number", "",0
+				P: "MinDampStrengthZ", "double", "Number", "",0
+				P: "MaxDampStrengthX", "double", "Number", "",0
+				P: "MaxDampStrengthY", "double", "Number", "",0
+				P: "MaxDampStrengthZ", "double", "Number", "",0
+				P: "PreferedAngleX", "double", "Number", "",0
+				P: "PreferedAngleY", "double", "Number", "",0
+				P: "PreferedAngleZ", "double", "Number", "",0
+				P: "LookAtProperty", "object", "", ""
+				P: "UpVectorProperty", "object", "", ""
+				P: "Show", "bool", "", "",1
+				P: "NegativePercentShapeSupport", "bool", "", "",1
+				P: "DefaultAttributeIndex", "int", "Integer", "",-1
+				P: "Freeze", "bool", "", "",0
+				P: "LODBox", "bool", "", "",0
+				P: "Lcl Translation", "Lcl Translation", "", "A",0,0,0
+				P: "Lcl Rotation", "Lcl Rotation", "", "A",0,0,0
+				P: "Lcl Scaling", "Lcl Scaling", "", "A",1,1,1
+				P: "Visibility", "Visibility", "", "A",1
+				P: "Visibility Inheritance", "Visibility Inheritance", "", "",1
+			}
+		}
+	}
+	ObjectType: "Geometry" {
+		Count: 1
+		PropertyTemplate: "FbxMesh" {
+			Properties70:  {
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "BBoxMin", "Vector3D", "Vector", "",0,0,0
+				P: "BBoxMax", "Vector3D", "Vector", "",0,0,0
+				P: "Primary Visibility", "bool", "", "",1
+				P: "Casts Shadows", "bool", "", "",1
+				P: "Receive Shadows", "bool", "", "",1
+			}
+		}
+	}
+	ObjectType: "Material" {
+		Count: 2
+		PropertyTemplate: "FbxSurfaceLambert" {
+			Properties70:  {
+				P: "ShadingModel", "KString", "", "", "Lambert"
+				P: "MultiLayer", "bool", "", "",0
+				P: "EmissiveColor", "Color", "", "A",0,0,0
+				P: "EmissiveFactor", "Number", "", "A",1
+				P: "AmbientColor", "Color", "", "A",0.2,0.2,0.2
+				P: "AmbientFactor", "Number", "", "A",1
+				P: "DiffuseColor", "Color", "", "A",0.8,0.8,0.8
+				P: "DiffuseFactor", "Number", "", "A",1
+				P: "Bump", "Vector3D", "Vector", "",0,0,0
+				P: "NormalMap", "Vector3D", "Vector", "",0,0,0
+				P: "BumpFactor", "double", "Number", "",1
+				P: "TransparentColor", "Color", "", "A",0,0,0
+				P: "TransparencyFactor", "Number", "", "A",0
+				P: "DisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "DisplacementFactor", "double", "Number", "",1
+				P: "VectorDisplacementColor", "ColorRGB", "Color", "",0,0,0
+				P: "VectorDisplacementFactor", "double", "Number", "",1
+			}
+		}
+	}
+	ObjectType: "Texture" {
+		Count: 3
+		PropertyTemplate: "FbxFileTexture" {
+			Properties70:  {
+				P: "TextureTypeUse", "enum", "", "",0
+				P: "Texture alpha", "Number", "", "A",1
+				P: "CurrentMappingType", "enum", "", "",0
+				P: "WrapModeU", "enum", "", "",0
+				P: "WrapModeV", "enum", "", "",0
+				P: "UVSwap", "bool", "", "",0
+				P: "PremultiplyAlpha", "bool", "", "",1
+				P: "Translation", "Vector", "", "A",0,0,0
+				P: "Rotation", "Vector", "", "A",0,0,0
+				P: "Scaling", "Vector", "", "A",1,1,1
+				P: "TextureRotationPivot", "Vector3D", "Vector", "",0,0,0
+				P: "TextureScalingPivot", "Vector3D", "Vector", "",0,0,0
+				P: "CurrentTextureBlendMode", "enum", "", "",1
+				P: "UVSet", "KString", "", "", "default"
+				P: "UseMaterial", "bool", "", "",0
+				P: "UseMipMap", "bool", "", "",0
+			}
+		}
+	}
+	ObjectType: "Video" {
+		Count: 3
+		PropertyTemplate: "FbxVideo" {
+			Properties70:  {
+				P: "Path", "KString", "XRefUrl", "", ""
+				P: "RelPath", "KString", "XRefUrl", "", ""
+				P: "Color", "ColorRGB", "Color", "",0.8,0.8,0.8
+				P: "ClipIn", "KTime", "Time", "",0
+				P: "ClipOut", "KTime", "Time", "",0
+				P: "Offset", "KTime", "Time", "",0
+				P: "PlaySpeed", "double", "Number", "",0
+				P: "FreeRunning", "bool", "", "",0
+				P: "Loop", "bool", "", "",0
+				P: "Mute", "bool", "", "",0
+				P: "AccessMode", "enum", "", "",0
+				P: "ImageSequence", "bool", "", "",0
+				P: "ImageSequenceOffset", "int", "Integer", "",0
+				P: "FrameRate", "double", "Number", "",0
+				P: "LastFrame", "int", "Integer", "",0
+				P: "Width", "int", "Integer", "",0
+				P: "Height", "int", "Integer", "",0
+				P: "StartFrame", "int", "Integer", "",0
+				P: "StopFrame", "int", "Integer", "",0
+				P: "InterlaceMode", "enum", "", "",0
+			}
+		}
+	}
+}
+
+; Object properties
+;------------------------------------------------------------------
+
+Objects:  {
+	Geometry: 2544149008432, "Geometry::Scene", "Mesh" {
+		Vertices: *24 {
+			a: -50,-50,50,50,-50,50,-50,50,50,50,50,50,-50,50,-50,50,50,-50,-50,-50,-50,50,-50,-50
+		} 
+		PolygonVertexIndex: *36 {
+			a: 0,3,-3,0,1,-4,2,5,-5,2,3,-6,4,7,-7,4,5,-8,6,1,-1,6,7,-2,1,5,-4,1,7,-6,6,2,-5,6,0,-3
+		} 
+		GeometryVersion: 124
+		LayerElementNormal: 0 {
+			Version: 102
+			Name: "Normals"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			Normals: *108 {
+				a: -0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,1,0,-0,1,0,-0,1,0,-0,1,0,-0,1,0,-0,1,0,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,-1,0,-0,-1,0,-0,-1,0,-0,-1,0,-0,-1,0,-0,-1,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0
+			} 
+			NormalsW: *36 {
+				a: 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+			} 
+		}
+		LayerElementBinormal: 0 {
+			Version: 102
+			Name: "Binormals"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			Binormals: *108 {
+				a: 0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,0,-1,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,1,0,-0,1,0,-0,1,0,-0,1,0,-0,1,0,-0,1,0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0
+			} 
+			BinormalsW: *36 {
+				a: 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+			} 
+
+		}
+		LayerElementTangent: 0 {
+			Version: 102
+			Name: "Tangents"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "Direct"
+			Tangents: *108 {
+				a: 1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0,0,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,-1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1,-0,0,1
+			} 
+			TangentsW: *36 {
+				a: 1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+			} 
+		}
+		LayerElementUV: 0 {
+			Version: 101
+			Name: "UVSet0"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "IndexToDirect"
+			UV: *48 {
+				a: 0,0,1,0,0,1,1,1,0,1,1,1,0,1,1,1,0,0,1,0,0,0,1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1,0
+			} 
+			UVIndex: *36 {
+				a: 0,3,2,0,1,3,8,5,4,8,9,5,10,7,6,10,11,7,12,14,13,12,15,14,16,18,17,16,19,18,20,22,21,20,23,22
+			} 
+		}
+		LayerElementUV: 1 {
+			Version: 101
+			Name: "UVSet1"
+			MappingInformationType: "ByPolygonVertex"
+			ReferenceInformationType: "IndexToDirect"
+			UV: *48 {
+				a: 0.690986514091492,0.347164392471313,0.996658086776733,0.347164392471313,0.690986514091492,0.652835845947266,0.996658086776733,0.652835845947266,0.309727311134338,0.347164243459702,0.00405576638877392,0.347164243459702,0.347164243459702,0.652835845947266,0.652835845947266,0.652835845947266,0.309727311134338,0.652835845947266,0.00405576638877392,0.652835845947266,0.347164243459702,0.347164243459702,0.652835845947266,0.347164243459702,0.347164243459702,0.00405576638877392,0.347164243459702,0.309727311134338,0.652835845947266,0.309727311134338,0.652835845947266,0.00405576638877392,0.690272808074951,0.309727311134338,0.995944261550903,0.309727311134338,0.995944261550903,0.00405576638877392,0.690272808074951,0.00405576638877392,0.309727311134338,0.00405576638877392,0.00405576638877392,0.00405576638877392,0.00405576638877392,0.309727311134338,0.309727311134338,0.309727311134338
+			} 
+			UVIndex: *36 {
+				a: 0,3,2,0,1,3,8,5,4,8,9,5,10,7,6,10,11,7,12,14,13,12,15,14,16,18,17,16,19,18,20,22,21,20,23,22
+			} 
+		}
+		LayerElementMaterial: 0 {
+			Version: 101
+			Name: "Material"
+			MappingInformationType: "AllSame"
+			ReferenceInformationType: "IndexToDirect"
+			Materials: *1 {
+				a: 0
+			} 
+		}
+		Layer: 0 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementNormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementBinormal"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementTangent"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementMaterial"
+				TypedIndex: 0
+			}
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 0
+			}
+		}
+		Layer: 1 {
+			Version: 100
+			LayerElement:  {
+				Type: "LayerElementUV"
+				TypedIndex: 1
+			}
+		}
+	}
+	Model: 2538995912752, "Model::ProcedualEnviroment", "Null" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+		}
+		Shading: Y
+		Culling: "CullingOff"
+	}
+	Model: 2538995914752, "Model::Floor", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-10000,-10.0000001490116,10000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",200,0.200000002980232,200
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995920752, "Model::Wall_0_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995916752, "Model::Wall_0_2", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,5000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995922752, "Model::Wall_0_3", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,7000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995918752, "Model::Wall_0_4", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,9000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995908752, "Model::Wall_0_5", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,11000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995924752, "Model::Wall_0_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995910752, "Model::Wall_0_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995934752, "Model::Wall_0_8", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,17000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995940752, "Model::Wall_0_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-1000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995936752, "Model::Wall_1_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-3000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995926752, "Model::Wall_1_4", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-3000,1000,9000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995938752, "Model::Wall_1_5", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-3000,1000,11000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995930752, "Model::Wall_1_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-3000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995942752, "Model::Wall_2_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-5000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995928752, "Model::Wall_2_2", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-5000,1000,5000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995932752, "Model::Wall_2_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-5000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995956752, "Model::Wall_2_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-5000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995958752, "Model::Wall_3_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995954752, "Model::Wall_3_2", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,5000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995950752, "Model::Wall_3_3", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,7000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995946752, "Model::Wall_3_5", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,11000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995948752, "Model::Wall_3_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995944752, "Model::Wall_3_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995960752, "Model::Wall_3_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-7000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995962752, "Model::Wall_4_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-9000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995964752, "Model::Wall_4_2", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-9000,1000,5000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995966752, "Model::Wall_4_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-9000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995952752, "Model::Wall_4_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-9000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995968752, "Model::Wall_4_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-9000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2538995970752, "Model::Wall_5_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-11000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185862928, "Model::Wall_5_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-11000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185856928, "Model::Wall_6_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185866928, "Model::Wall_6_1", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,3000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185864928, "Model::Wall_6_2", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,5000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185852928, "Model::Wall_6_3", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,7000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185868928, "Model::Wall_6_4", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,9000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185858928, "Model::Wall_6_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185854928, "Model::Wall_6_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185870928, "Model::Wall_6_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-13000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185872928, "Model::Wall_7_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-15000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185874928, "Model::Wall_7_1", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-15000,1000,3000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185860928, "Model::Wall_7_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-15000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185876928, "Model::Wall_7_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-15000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185882928, "Model::Wall_8_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185888928, "Model::Wall_8_1", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,3000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185890928, "Model::Wall_8_3", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,7000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185892928, "Model::Wall_8_4", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,9000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185878928, "Model::Wall_8_8", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,17000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185894928, "Model::Wall_8_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-17000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185880928, "Model::Wall_9_0", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,1000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185896928, "Model::Wall_9_1", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,3000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185898928, "Model::Wall_9_3", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,7000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185886928, "Model::Wall_9_4", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,9000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185884928, "Model::Wall_9_5", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,11000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185902928, "Model::Wall_9_6", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,13000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185904928, "Model::Wall_9_7", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,15000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185908928, "Model::Wall_9_8", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,17000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Model: 2528185910928, "Model::Wall_9_9", "Mesh" {
+		Version: 232
+		Properties70:  {
+			P: "RotationOrder", "enum", "", "",4
+			P: "RotationActive", "bool", "", "",1
+			P: "InheritType", "enum", "", "",1
+			P: "ScalingMax", "Vector3D", "Vector", "",0,0,0
+			P: "DefaultAttributeIndex", "int", "Integer", "",0
+			P: "Lcl Translation", "Lcl Translation", "", "A",-19000,1000,19000
+			P: "Lcl Scaling", "Lcl Scaling", "", "A",20,20,20
+		}
+		Shading: W
+		Culling: "CullingOff"
+	}
+	Material: 2538996705040, "Material::_5abdab9bf64818adacd4984d5925e5ca_no_bg_preview__carve_photos_", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "AmbientColor", "Color", "", "A",0,0,0
+			P: "DiffuseColor", "Color", "", "A",0.800000011920929,0.800000011920929,0.800000011920929
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0,0,0
+			P: "Diffuse", "Vector3D", "Vector", "",0.800000011920929,0.800000011920929,0.800000011920929
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Material: 2538996715440, "Material::e05eae72d4fb12a6c849d350f6404440", "" {
+		Version: 102
+		ShadingModel: "lambert"
+		MultiLayer: 0
+		Properties70:  {
+			P: "AmbientColor", "Color", "", "A",0,0,0
+			P: "DiffuseColor", "Color", "", "A",0.800000011920929,0.800000011920929,0.800000011920929
+			P: "Emissive", "Vector3D", "Vector", "",0,0,0
+			P: "Ambient", "Vector3D", "Vector", "",0,0,0
+			P: "Diffuse", "Vector3D", "Vector", "",0.800000011920929,0.800000011920929,0.800000011920929
+			P: "Opacity", "double", "Number", "",1
+		}
+	}
+	Video: 2528185136144, "Video::DiffuseColor_Texture", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+			P: "RelPath", "KString", "XRefUrl", "", "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+		}
+		UseMipMap: 0
+		Filename: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+	}
+	Video: 2528185138064, "Video::DiffuseColor_Texture_1", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+			P: "RelPath", "KString", "XRefUrl", "", "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+		}
+		UseMipMap: 0
+		Filename: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+	}
+	Video: 2528185139504, "Video::NormalMap_Texture", "Clip" {
+		Type: "Clip"
+		Properties70:  {
+			P: "Path", "KString", "XRefUrl", "", "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+			P: "RelPath", "KString", "XRefUrl", "", "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+		}
+		UseMipMap: 0
+		Filename: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+	}
+	Texture: 2528185163504, "Texture::DiffuseColor_Texture", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::DiffuseColor_Texture"
+		Media: "Video::DiffuseColor_Texture"
+		FileName: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\5abdab9bf64818adacd4984d5925e5ca-no-bg-preview (carve.photos).png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Texture: 2528185146704, "Texture::DiffuseColor_Texture_1", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::DiffuseColor_Texture_1"
+		Media: "Video::DiffuseColor_Texture_1"
+		FileName: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\source\пейзаж ск.fbm\e05eae72d4fb12a6c849d350f6404440.jpg"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+	Texture: 2528185146224, "Texture::NormalMap_Texture", "" {
+		Type: "TextureVideoClip"
+		Version: 202
+		TextureName: "Texture::NormalMap_Texture"
+		Media: "Video::NormalMap_Texture"
+		FileName: "D:\Uni\M-ARP\MAPR Projekt\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+		RelativeFilename: "..\Unity\TestProjekt\Assets\Assets_custom\landscape-forest-mountains\textures\NormalMap.png"
+		ModelUVTranslation: 0,0
+		ModelUVScaling: 1,1
+		Texture_Alpha_Source: "None"
+		Cropping: 0,0,0,0
+	}
+}
+
+; Object connections
+;------------------------------------------------------------------
+
+Connections:  {
+	
+	;Model::ProcedualEnviroment, Model::RootNode
+	C: "OO",2538995912752,0
+	
+	;Model::Floor, Model::ProcedualEnviroment
+	C: "OO",2538995914752,2538995912752
+	
+	;Model::Wall_0_0, Model::ProcedualEnviroment
+	C: "OO",2538995920752,2538995912752
+	
+	;Model::Wall_0_2, Model::ProcedualEnviroment
+	C: "OO",2538995916752,2538995912752
+	
+	;Model::Wall_0_3, Model::ProcedualEnviroment
+	C: "OO",2538995922752,2538995912752
+	
+	;Model::Wall_0_4, Model::ProcedualEnviroment
+	C: "OO",2538995918752,2538995912752
+	
+	;Model::Wall_0_5, Model::ProcedualEnviroment
+	C: "OO",2538995908752,2538995912752
+	
+	;Model::Wall_0_6, Model::ProcedualEnviroment
+	C: "OO",2538995924752,2538995912752
+	
+	;Model::Wall_0_7, Model::ProcedualEnviroment
+	C: "OO",2538995910752,2538995912752
+	
+	;Model::Wall_0_8, Model::ProcedualEnviroment
+	C: "OO",2538995934752,2538995912752
+	
+	;Model::Wall_0_9, Model::ProcedualEnviroment
+	C: "OO",2538995940752,2538995912752
+	
+	;Model::Wall_1_0, Model::ProcedualEnviroment
+	C: "OO",2538995936752,2538995912752
+	
+	;Model::Wall_1_4, Model::ProcedualEnviroment
+	C: "OO",2538995926752,2538995912752
+	
+	;Model::Wall_1_5, Model::ProcedualEnviroment
+	C: "OO",2538995938752,2538995912752
+	
+	;Model::Wall_1_9, Model::ProcedualEnviroment
+	C: "OO",2538995930752,2538995912752
+	
+	;Model::Wall_2_0, Model::ProcedualEnviroment
+	C: "OO",2538995942752,2538995912752
+	
+	;Model::Wall_2_2, Model::ProcedualEnviroment
+	C: "OO",2538995928752,2538995912752
+	
+	;Model::Wall_2_7, Model::ProcedualEnviroment
+	C: "OO",2538995932752,2538995912752
+	
+	;Model::Wall_2_9, Model::ProcedualEnviroment
+	C: "OO",2538995956752,2538995912752
+	
+	;Model::Wall_3_0, Model::ProcedualEnviroment
+	C: "OO",2538995958752,2538995912752
+	
+	;Model::Wall_3_2, Model::ProcedualEnviroment
+	C: "OO",2538995954752,2538995912752
+	
+	;Model::Wall_3_3, Model::ProcedualEnviroment
+	C: "OO",2538995950752,2538995912752
+	
+	;Model::Wall_3_5, Model::ProcedualEnviroment
+	C: "OO",2538995946752,2538995912752
+	
+	;Model::Wall_3_6, Model::ProcedualEnviroment
+	C: "OO",2538995948752,2538995912752
+	
+	;Model::Wall_3_7, Model::ProcedualEnviroment
+	C: "OO",2538995944752,2538995912752
+	
+	;Model::Wall_3_9, Model::ProcedualEnviroment
+	C: "OO",2538995960752,2538995912752
+	
+	;Model::Wall_4_0, Model::ProcedualEnviroment
+	C: "OO",2538995962752,2538995912752
+	
+	;Model::Wall_4_2, Model::ProcedualEnviroment
+	C: "OO",2538995964752,2538995912752
+	
+	;Model::Wall_4_6, Model::ProcedualEnviroment
+	C: "OO",2538995966752,2538995912752
+	
+	;Model::Wall_4_7, Model::ProcedualEnviroment
+	C: "OO",2538995952752,2538995912752
+	
+	;Model::Wall_4_9, Model::ProcedualEnviroment
+	C: "OO",2538995968752,2538995912752
+	
+	;Model::Wall_5_0, Model::ProcedualEnviroment
+	C: "OO",2538995970752,2538995912752
+	
+	;Model::Wall_5_9, Model::ProcedualEnviroment
+	C: "OO",2528185862928,2538995912752
+	
+	;Model::Wall_6_0, Model::ProcedualEnviroment
+	C: "OO",2528185856928,2538995912752
+	
+	;Model::Wall_6_1, Model::ProcedualEnviroment
+	C: "OO",2528185866928,2538995912752
+	
+	;Model::Wall_6_2, Model::ProcedualEnviroment
+	C: "OO",2528185864928,2538995912752
+	
+	;Model::Wall_6_3, Model::ProcedualEnviroment
+	C: "OO",2528185852928,2538995912752
+	
+	;Model::Wall_6_4, Model::ProcedualEnviroment
+	C: "OO",2528185868928,2538995912752
+	
+	;Model::Wall_6_6, Model::ProcedualEnviroment
+	C: "OO",2528185858928,2538995912752
+	
+	;Model::Wall_6_7, Model::ProcedualEnviroment
+	C: "OO",2528185854928,2538995912752
+	
+	;Model::Wall_6_9, Model::ProcedualEnviroment
+	C: "OO",2528185870928,2538995912752
+	
+	;Model::Wall_7_0, Model::ProcedualEnviroment
+	C: "OO",2528185872928,2538995912752
+	
+	;Model::Wall_7_1, Model::ProcedualEnviroment
+	C: "OO",2528185874928,2538995912752
+	
+	;Model::Wall_7_6, Model::ProcedualEnviroment
+	C: "OO",2528185860928,2538995912752
+	
+	;Model::Wall_7_9, Model::ProcedualEnviroment
+	C: "OO",2528185876928,2538995912752
+	
+	;Model::Wall_8_0, Model::ProcedualEnviroment
+	C: "OO",2528185882928,2538995912752
+	
+	;Model::Wall_8_1, Model::ProcedualEnviroment
+	C: "OO",2528185888928,2538995912752
+	
+	;Model::Wall_8_3, Model::ProcedualEnviroment
+	C: "OO",2528185890928,2538995912752
+	
+	;Model::Wall_8_4, Model::ProcedualEnviroment
+	C: "OO",2528185892928,2538995912752
+	
+	;Model::Wall_8_8, Model::ProcedualEnviroment
+	C: "OO",2528185878928,2538995912752
+	
+	;Model::Wall_8_9, Model::ProcedualEnviroment
+	C: "OO",2528185894928,2538995912752
+	
+	;Model::Wall_9_0, Model::ProcedualEnviroment
+	C: "OO",2528185880928,2538995912752
+	
+	;Model::Wall_9_1, Model::ProcedualEnviroment
+	C: "OO",2528185896928,2538995912752
+	
+	;Model::Wall_9_3, Model::ProcedualEnviroment
+	C: "OO",2528185898928,2538995912752
+	
+	;Model::Wall_9_4, Model::ProcedualEnviroment
+	C: "OO",2528185886928,2538995912752
+	
+	;Model::Wall_9_5, Model::ProcedualEnviroment
+	C: "OO",2528185884928,2538995912752
+	
+	;Model::Wall_9_6, Model::ProcedualEnviroment
+	C: "OO",2528185902928,2538995912752
+	
+	;Model::Wall_9_7, Model::ProcedualEnviroment
+	C: "OO",2528185904928,2538995912752
+	
+	;Model::Wall_9_8, Model::ProcedualEnviroment
+	C: "OO",2528185908928,2538995912752
+	
+	;Model::Wall_9_9, Model::ProcedualEnviroment
+	C: "OO",2528185910928,2538995912752
+	
+	;Material::_5abdab9bf64818adacd4984d5925e5ca_no_bg_preview__carve_photos_, Model::Floor
+	C: "OO",2538996705040,2538995914752
+	
+	;Geometry::Scene, Model::Floor
+	C: "OO",2544149008432,2538995914752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_0
+	C: "OO",2538996715440,2538995920752
+	
+	;Geometry::Scene, Model::Wall_0_0
+	C: "OO",2544149008432,2538995920752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_2
+	C: "OO",2538996715440,2538995916752
+	
+	;Geometry::Scene, Model::Wall_0_2
+	C: "OO",2544149008432,2538995916752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_3
+	C: "OO",2538996715440,2538995922752
+	
+	;Geometry::Scene, Model::Wall_0_3
+	C: "OO",2544149008432,2538995922752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_4
+	C: "OO",2538996715440,2538995918752
+	
+	;Geometry::Scene, Model::Wall_0_4
+	C: "OO",2544149008432,2538995918752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_5
+	C: "OO",2538996715440,2538995908752
+	
+	;Geometry::Scene, Model::Wall_0_5
+	C: "OO",2544149008432,2538995908752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_6
+	C: "OO",2538996715440,2538995924752
+	
+	;Geometry::Scene, Model::Wall_0_6
+	C: "OO",2544149008432,2538995924752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_7
+	C: "OO",2538996715440,2538995910752
+	
+	;Geometry::Scene, Model::Wall_0_7
+	C: "OO",2544149008432,2538995910752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_8
+	C: "OO",2538996715440,2538995934752
+	
+	;Geometry::Scene, Model::Wall_0_8
+	C: "OO",2544149008432,2538995934752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_0_9
+	C: "OO",2538996715440,2538995940752
+	
+	;Geometry::Scene, Model::Wall_0_9
+	C: "OO",2544149008432,2538995940752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_1_0
+	C: "OO",2538996715440,2538995936752
+	
+	;Geometry::Scene, Model::Wall_1_0
+	C: "OO",2544149008432,2538995936752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_1_4
+	C: "OO",2538996715440,2538995926752
+	
+	;Geometry::Scene, Model::Wall_1_4
+	C: "OO",2544149008432,2538995926752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_1_5
+	C: "OO",2538996715440,2538995938752
+	
+	;Geometry::Scene, Model::Wall_1_5
+	C: "OO",2544149008432,2538995938752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_1_9
+	C: "OO",2538996715440,2538995930752
+	
+	;Geometry::Scene, Model::Wall_1_9
+	C: "OO",2544149008432,2538995930752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_2_0
+	C: "OO",2538996715440,2538995942752
+	
+	;Geometry::Scene, Model::Wall_2_0
+	C: "OO",2544149008432,2538995942752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_2_2
+	C: "OO",2538996715440,2538995928752
+	
+	;Geometry::Scene, Model::Wall_2_2
+	C: "OO",2544149008432,2538995928752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_2_7
+	C: "OO",2538996715440,2538995932752
+	
+	;Geometry::Scene, Model::Wall_2_7
+	C: "OO",2544149008432,2538995932752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_2_9
+	C: "OO",2538996715440,2538995956752
+	
+	;Geometry::Scene, Model::Wall_2_9
+	C: "OO",2544149008432,2538995956752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_0
+	C: "OO",2538996715440,2538995958752
+	
+	;Geometry::Scene, Model::Wall_3_0
+	C: "OO",2544149008432,2538995958752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_2
+	C: "OO",2538996715440,2538995954752
+	
+	;Geometry::Scene, Model::Wall_3_2
+	C: "OO",2544149008432,2538995954752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_3
+	C: "OO",2538996715440,2538995950752
+	
+	;Geometry::Scene, Model::Wall_3_3
+	C: "OO",2544149008432,2538995950752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_5
+	C: "OO",2538996715440,2538995946752
+	
+	;Geometry::Scene, Model::Wall_3_5
+	C: "OO",2544149008432,2538995946752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_6
+	C: "OO",2538996715440,2538995948752
+	
+	;Geometry::Scene, Model::Wall_3_6
+	C: "OO",2544149008432,2538995948752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_7
+	C: "OO",2538996715440,2538995944752
+	
+	;Geometry::Scene, Model::Wall_3_7
+	C: "OO",2544149008432,2538995944752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_3_9
+	C: "OO",2538996715440,2538995960752
+	
+	;Geometry::Scene, Model::Wall_3_9
+	C: "OO",2544149008432,2538995960752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_4_0
+	C: "OO",2538996715440,2538995962752
+	
+	;Geometry::Scene, Model::Wall_4_0
+	C: "OO",2544149008432,2538995962752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_4_2
+	C: "OO",2538996715440,2538995964752
+	
+	;Geometry::Scene, Model::Wall_4_2
+	C: "OO",2544149008432,2538995964752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_4_6
+	C: "OO",2538996715440,2538995966752
+	
+	;Geometry::Scene, Model::Wall_4_6
+	C: "OO",2544149008432,2538995966752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_4_7
+	C: "OO",2538996715440,2538995952752
+	
+	;Geometry::Scene, Model::Wall_4_7
+	C: "OO",2544149008432,2538995952752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_4_9
+	C: "OO",2538996715440,2538995968752
+	
+	;Geometry::Scene, Model::Wall_4_9
+	C: "OO",2544149008432,2538995968752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_5_0
+	C: "OO",2538996715440,2538995970752
+	
+	;Geometry::Scene, Model::Wall_5_0
+	C: "OO",2544149008432,2538995970752
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_5_9
+	C: "OO",2538996715440,2528185862928
+	
+	;Geometry::Scene, Model::Wall_5_9
+	C: "OO",2544149008432,2528185862928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_0
+	C: "OO",2538996715440,2528185856928
+	
+	;Geometry::Scene, Model::Wall_6_0
+	C: "OO",2544149008432,2528185856928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_1
+	C: "OO",2538996715440,2528185866928
+	
+	;Geometry::Scene, Model::Wall_6_1
+	C: "OO",2544149008432,2528185866928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_2
+	C: "OO",2538996715440,2528185864928
+	
+	;Geometry::Scene, Model::Wall_6_2
+	C: "OO",2544149008432,2528185864928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_3
+	C: "OO",2538996715440,2528185852928
+	
+	;Geometry::Scene, Model::Wall_6_3
+	C: "OO",2544149008432,2528185852928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_4
+	C: "OO",2538996715440,2528185868928
+	
+	;Geometry::Scene, Model::Wall_6_4
+	C: "OO",2544149008432,2528185868928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_6
+	C: "OO",2538996715440,2528185858928
+	
+	;Geometry::Scene, Model::Wall_6_6
+	C: "OO",2544149008432,2528185858928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_7
+	C: "OO",2538996715440,2528185854928
+	
+	;Geometry::Scene, Model::Wall_6_7
+	C: "OO",2544149008432,2528185854928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_6_9
+	C: "OO",2538996715440,2528185870928
+	
+	;Geometry::Scene, Model::Wall_6_9
+	C: "OO",2544149008432,2528185870928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_7_0
+	C: "OO",2538996715440,2528185872928
+	
+	;Geometry::Scene, Model::Wall_7_0
+	C: "OO",2544149008432,2528185872928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_7_1
+	C: "OO",2538996715440,2528185874928
+	
+	;Geometry::Scene, Model::Wall_7_1
+	C: "OO",2544149008432,2528185874928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_7_6
+	C: "OO",2538996715440,2528185860928
+	
+	;Geometry::Scene, Model::Wall_7_6
+	C: "OO",2544149008432,2528185860928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_7_9
+	C: "OO",2538996715440,2528185876928
+	
+	;Geometry::Scene, Model::Wall_7_9
+	C: "OO",2544149008432,2528185876928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_0
+	C: "OO",2538996715440,2528185882928
+	
+	;Geometry::Scene, Model::Wall_8_0
+	C: "OO",2544149008432,2528185882928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_1
+	C: "OO",2538996715440,2528185888928
+	
+	;Geometry::Scene, Model::Wall_8_1
+	C: "OO",2544149008432,2528185888928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_3
+	C: "OO",2538996715440,2528185890928
+	
+	;Geometry::Scene, Model::Wall_8_3
+	C: "OO",2544149008432,2528185890928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_4
+	C: "OO",2538996715440,2528185892928
+	
+	;Geometry::Scene, Model::Wall_8_4
+	C: "OO",2544149008432,2528185892928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_8
+	C: "OO",2538996715440,2528185878928
+	
+	;Geometry::Scene, Model::Wall_8_8
+	C: "OO",2544149008432,2528185878928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_8_9
+	C: "OO",2538996715440,2528185894928
+	
+	;Geometry::Scene, Model::Wall_8_9
+	C: "OO",2544149008432,2528185894928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_0
+	C: "OO",2538996715440,2528185880928
+	
+	;Geometry::Scene, Model::Wall_9_0
+	C: "OO",2544149008432,2528185880928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_1
+	C: "OO",2538996715440,2528185896928
+	
+	;Geometry::Scene, Model::Wall_9_1
+	C: "OO",2544149008432,2528185896928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_3
+	C: "OO",2538996715440,2528185898928
+	
+	;Geometry::Scene, Model::Wall_9_3
+	C: "OO",2544149008432,2528185898928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_4
+	C: "OO",2538996715440,2528185886928
+	
+	;Geometry::Scene, Model::Wall_9_4
+	C: "OO",2544149008432,2528185886928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_5
+	C: "OO",2538996715440,2528185884928
+	
+	;Geometry::Scene, Model::Wall_9_5
+	C: "OO",2544149008432,2528185884928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_6
+	C: "OO",2538996715440,2528185902928
+	
+	;Geometry::Scene, Model::Wall_9_6
+	C: "OO",2544149008432,2528185902928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_7
+	C: "OO",2538996715440,2528185904928
+	
+	;Geometry::Scene, Model::Wall_9_7
+	C: "OO",2544149008432,2528185904928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_8
+	C: "OO",2538996715440,2528185908928
+	
+	;Geometry::Scene, Model::Wall_9_8
+	C: "OO",2544149008432,2528185908928
+	
+	;Material::e05eae72d4fb12a6c849d350f6404440, Model::Wall_9_9
+	C: "OO",2538996715440,2528185910928
+	
+	;Geometry::Scene, Model::Wall_9_9
+	C: "OO",2544149008432,2528185910928
+	
+	;Texture::DiffuseColor_Texture, Material::_5abdab9bf64818adacd4984d5925e5ca_no_bg_preview__carve_photos_
+	C: "OO",2528185163504,2538996705040
+	
+	;Texture::DiffuseColor_Texture, Material::_5abdab9bf64818adacd4984d5925e5ca_no_bg_preview__carve_photos_
+	C: "OP",2528185163504,2538996705040, "DiffuseColor"
+	
+	;Video::DiffuseColor_Texture, Texture::DiffuseColor_Texture
+	C: "OO",2528185136144,2528185163504
+	
+	;Texture::DiffuseColor_Texture_1, Material::e05eae72d4fb12a6c849d350f6404440
+	C: "OO",2528185146704,2538996715440
+	
+	;Texture::NormalMap_Texture, Material::e05eae72d4fb12a6c849d350f6404440
+	C: "OO",2528185146224,2538996715440
+	
+	;Texture::DiffuseColor_Texture_1, Material::e05eae72d4fb12a6c849d350f6404440
+	C: "OP",2528185146704,2538996715440, "DiffuseColor"
+	
+	;Texture::NormalMap_Texture, Material::e05eae72d4fb12a6c849d350f6404440
+	C: "OP",2528185146224,2538996715440, "NormalMap"
+	
+	;Video::DiffuseColor_Texture_1, Texture::DiffuseColor_Texture_1
+	C: "OO",2528185138064,2528185146704
+	
+	;Video::NormalMap_Texture, Texture::NormalMap_Texture
+	C: "OO",2528185139504,2528185146224
+}
+;Takes section
+;----------------------------------------------------
+
+Takes:  {
+	Current: ""
+}
